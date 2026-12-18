@@ -7,17 +7,16 @@ A one-page, bilingual (English/Spanish) site for GitHub Pages. It is a single `i
 1. **Review every line with Natalia.** The content comes from her CV and the Coiba project. Search the file for `TO CONFIRM` / `POR CONFIRMAR` (highlighted in yellow on the page):
    - Insights posts: keep them as "coming soon" or remove the section until there's a first piece
    - Whether "Book a free 30-minute call" and "fixed fee" match how she wants to work
-2. **Photos.** The page loads five Coiba photos straight from Wikimedia Commons, which hosts only freely licensed files. Before going live:
-   - Open each file page below, note the photographer and license, and add the credit line to the footer. CC BY and CC BY-SA require attribution.
-   - Download each file (use a mid-size version, about 1,600–2,000 px wide) into `images/`, then change the five `--img-...` URLs at the top of `index.html` to `images/<name>.jpg`. That's faster and more reliable than loading from Wikimedia.
+2. **Photos.** The page loads five Coiba photos straight from Wikimedia Commons. All five are licensed CC BY 2.0, which allows use (including commercial) as long as the photographer is credited with a link to the license. The credits are already in the footer; keep them if you change the footer, and add a credit for any new photo you add.
+   - Optional: download each file (a mid-size version, about 1,600–2,000 px wide) into `images/`, then change the five `--img-...` URLs at the top of `index.html` to `images/<name>.jpg`. That's faster and more reliable than loading from Wikimedia.
 
-   | Used for | Wikimedia Commons file |
-   | --- | --- |
-   | Hero | https://commons.wikimedia.org/wiki/File:Coiba_National_Park,_Panama_(View_from_Isla_Coiba)_(8371374375).jpg |
-   | Reef photo, insight card | https://commons.wikimedia.org/wiki/File:Healthy_Reef_(2067197055).jpg |
-   | Case study | https://commons.wikimedia.org/wiki/File:Isla_Canales_de_Afuera_Shallows_(2063365818).jpg |
-| Contact background | https://commons.wikimedia.org/wiki/File:Coiba_Panama_(26216765884).jpg |
-   | Insight card | https://commons.wikimedia.org/wiki/File:Coral_hawkfish_(2063386479).jpg |
+   | Used for | Photographer | License | Wikimedia Commons file |
+   | --- | --- | --- | --- |
+   | Hero | Alex Proimos | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Coiba_National_Park,_Panama_(View_from_Isla_Coiba)_(8371374375).jpg |
+   | Reef photo, insight card | Laszlo Ilyes | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Healthy_Reef_(2067197055).jpg |
+   | Case study | Laszlo Ilyes | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Isla_Canales_de_Afuera_Shallows_(2063365818).jpg |
+   | Contact background | dronepicr | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Coiba_Panama_(26216765884).jpg |
+   | Insight card | Laszlo Ilyes | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Coral_hawkfish_(2063386479).jpg |
 
    More options: https://commons.wikimedia.org/wiki/Category:Parque_Nacional_Coiba. If a photo doesn't load, the page falls back to an ocean-colored gradient, so it never shows a broken image.
 
