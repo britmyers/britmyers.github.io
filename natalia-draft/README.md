@@ -5,7 +5,6 @@ A one-page, bilingual (English/Spanish) site for GitHub Pages. It is a single `i
 ## Before publishing
 
 1. **Review every line with Natalia.** The content comes from her CV and the Coiba project. Search the file for `TO CONFIRM` / `POR CONFIRMAR` (highlighted in yellow on the page):
-   - LinkedIn URL (two places)
    - Headshot (`images/headshot.jpg`)
    - Insights posts: keep them as "coming soon" or remove the section until there's a first piece
    - Whether "Book a free 30-minute call" and "fixed fee" match how she wants to work
