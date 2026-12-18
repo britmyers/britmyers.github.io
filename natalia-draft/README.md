@@ -24,7 +24,7 @@ A one-page, bilingual (English/Spanish) site for GitHub Pages. It is a single `i
 ## Put it on GitHub Pages
 
 1. Create a free GitHub account and a new **public** repository. Name it `<username>.github.io` for the address `https://<username>.github.io`, or any name for `https://<username>.github.io/<repo>`.
-2. Upload `index.html`, `README.md` and the `images/` folder (it holds her headshot) (**Add file → Upload files**), then commit.
+2. Upload `index.html`, `README.md`, the `images/` folder (her headshot) and the `files/` folder (her CV) (**Add file → Upload files**), then commit.
 3. Go to **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save. The site is live within a few minutes.
 4. Optional: buy a domain (for example `nataliananavarro.com`) and add it under **Settings → Pages → Custom domain**.
 
@@ -48,3 +48,7 @@ There are no testimonials yet. There's a comment in the HTML showing where to ad
 
 - **Text:** every sentence appears twice, as `<span lang="en">` and `<span lang="es">`. Edit both. The ES/EN button switches language and remembers the choice; the default follows the visitor's browser language.
 - **Colors:** set at the top of the `<style>` block (`--navy`, `--teal`, `--coral`, and so on).
+
+## CV download
+
+`files/Natalia-Navarro-Lasso-CV.pdf` is the ocean-governance CV with her phone number removed, because posted PDFs get picked up by scrapers. When she updates her CV, export a new PDF without the phone number and replace this file, keeping the same name so the links still work.
