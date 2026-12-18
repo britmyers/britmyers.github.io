@@ -5,7 +5,6 @@ A one-page, bilingual (English/Spanish) site for GitHub Pages. It is a single `i
 ## Before publishing
 
 1. **Review every line with Natalia.** The content comes from her CV and the Coiba project. Search the file for `TO CONFIRM` / `POR CONFIRMAR` (highlighted in yellow on the page):
-   - Headshot (`images/headshot.jpg`)
    - Insights posts: keep them as "coming soon" or remove the section until there's a first piece
    - Whether "Book a free 30-minute call" and "fixed fee" match how she wants to work
 2. **Photos.** The page loads four Coiba photos straight from Wikimedia Commons, which hosts only freely licensed files. Before going live:
@@ -24,7 +23,7 @@ A one-page, bilingual (English/Spanish) site for GitHub Pages. It is a single `i
 ## Put it on GitHub Pages
 
 1. Create a free GitHub account and a new **public** repository. Name it `<username>.github.io` for the address `https://<username>.github.io`, or any name for `https://<username>.github.io/<repo>`.
-2. Upload `index.html`, `README.md` and the `images/` folder (**Add file → Upload files**), then commit.
+2. Upload `index.html`, `README.md` and the `images/` folder (it holds her headshot) (**Add file → Upload files**), then commit.
 3. Go to **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save. The site is live within a few minutes.
 4. Optional: buy a domain (for example `nataliananavarro.com`) and add it under **Settings → Pages → Custom domain**.
 
