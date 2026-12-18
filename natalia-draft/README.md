@@ -1,0 +1,51 @@
+# Natalia Navarro Lasso: consulting site (draft)
+
+A one-page, bilingual (English/Spanish) site for GitHub Pages. It is a single `index.html` with no build step and no dependencies.
+
+## Before publishing
+
+1. **Review every line with Natalia.** The content comes from her CV and the Coiba project. Search the file for `TO CONFIRM` / `POR CONFIRMAR` (highlighted in yellow on the page):
+   - LinkedIn URL (two places)
+   - Headshot (`images/headshot.jpg`)
+   - Insights posts: keep them as "coming soon" or remove the section until there's a first piece
+   - Whether "Book a free 30-minute call" and "fixed fee" match how she wants to work
+2. **Photos.** The page loads four Coiba photos straight from Wikimedia Commons, which hosts only freely licensed files. Before going live:
+   - Open each file page below, note the photographer and license, and add the credit line to the footer. CC BY and CC BY-SA require attribution.
+   - Download each file (use a mid-size version, about 1,600–2,000 px wide) into `images/`, then change the four `--img-...` URLs at the top of `index.html` to `images/<name>.jpg`. That's faster and more reliable than loading from Wikimedia.
+
+   | Used for | Wikimedia Commons file |
+   | --- | --- |
+   | Hero | https://commons.wikimedia.org/wiki/File:Coiba_National_Park,_Panama_(View_from_Isla_Coiba)_(8371374375).jpg |
+   | Reef photo, insight card | https://commons.wikimedia.org/wiki/File:Healthy_Reef_(2067197055).jpg |
+   | Case study, contact background | https://commons.wikimedia.org/wiki/File:Coiba_Panama_(26216765884).jpg |
+   | Insight card | https://commons.wikimedia.org/wiki/File:Coral_hawkfish_(2063386479).jpg |
+
+   More options: https://commons.wikimedia.org/wiki/Category:Parque_Nacional_Coiba. If a photo doesn't load, the page falls back to an ocean-colored gradient, so it never shows a broken image.
+
+## Put it on GitHub Pages
+
+1. Create a free GitHub account and a new **public** repository. Name it `<username>.github.io` for the address `https://<username>.github.io`, or any name for `https://<username>.github.io/<repo>`.
+2. Upload `index.html`, `README.md` and the `images/` folder (**Add file → Upload files**), then commit.
+3. Go to **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save. The site is live within a few minutes.
+4. Optional: buy a domain (for example `nataliananavarro.com`) and add it under **Settings → Pages → Custom domain**.
+
+## How the page is structured
+
+The layout follows common advice for independent consultants: say who you serve and what you solve in the first screen, show proof, frame services around problems and outcomes, and give one clear next step.
+
+1. Hero: who she serves, the problem, the outcome, and one call to action (a free intro call)
+2. Credibility strip (organizations she has worked with)
+3. "Sound familiar?": problems visitors will recognize
+4. Services, each with its outcome
+5. Featured work: the Coiba case study (problem, approach, what it will produce), plus the climate law review and SOA Panama
+6. How it works (call, scope and quote, delivery)
+7. About, with headshot and credentials
+8. Insights (short articles)
+9. Contact
+
+There are no testimonials yet. There's a comment in the HTML showing where to add them once a client or partner agrees to be quoted by name.
+
+## Editing
+
+- **Text:** every sentence appears twice, as `<span lang="en">` and `<span lang="es">`. Edit both. The ES/EN button switches language and remembers the choice; the default follows the visitor's browser language.
+- **Colors:** set at the top of the `<style>` block (`--navy`, `--teal`, `--coral`, and so on).
