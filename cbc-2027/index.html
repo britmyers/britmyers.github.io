@@ -39,6 +39,7 @@ a{color:inherit;text-underline-offset:3px}
 <style>
 .day{list-style:none;margin:22px 0 0;padding:0}
 .day li{display:grid;grid-template-columns:150px 40px minmax(0,1fr) auto;gap:6px 18px;align-items:start;padding:12px 0;border-top:1px solid var(--line)}
+.day .pin:empty{visibility:hidden}
 .day time{font-weight:800;font-size:18px;font-variant-numeric:tabular-nums}
 .pin{width:34px;height:34px;border-radius:50%;background:var(--go);color:#fff;font-weight:800;display:grid;place-items:center;line-height:1;padding-top:3px}
 .day p{margin:0}.day .tip{color:var(--soft);font-size:15px}.day .t button{min-height:44px;padding:4px 14px;border:1.5px solid var(--line);border-radius:6px;background:none;color:var(--ink);font:600 15px Overpass,system-ui,sans-serif;cursor:pointer}.day button:focus-visible{outline:3px solid var(--go);outline-offset:2px}
@@ -146,8 +147,9 @@ const day=[['6:45–7:15 AM',1,'Christensen Pond, owling','','Listen for owls. H
 ['2:55–3:00 PM',12,'Westside Hwy pasture','Red-tailed Hawk, American Robin, Dark-eyed Junco and Song Sparrow along the field edges.','Quick scan just north of SW 220th. SW 204th does not connect through, so reach it from 220th.'],
 ['3:05–3:25 PM',13,'Madrona Rd, Green Valley Creek','Varied Thrush, Golden-crowned Kinglet, Dark-eyed Junco, Pine Siskin. Listen for Pacific Wren and Brown Creeper from the ravine.','Large forested ravine with few past checklists. Twelve Varied Thrushes were counted here on December 29, 2024.'],
 ['3:35–4:15 PM',2,'Lisabuela Park, second visit','','Tide falls from about 8 ft to 6 ft, the best shorebird window. Sun may be in your eyes.'],
-['4:25–5:00 PM',10,'Finish at Ernst Pond, dusk','','Listen for owls. Sunset is 4:32 PM and the park closes at 5:02. To stay longer, listen from Old Mill Rd until about 5:30.'],
-['If time allows','+','115th Ave and SW 238th St','Pine Siskin, House Finch, Dark-eyed Junco, Canada Goose.','Optional, between stops 9 and 10. Wooded lots and small fields.']];
+['4:25–5:00 PM',10,'Finish at Ernst Pond, dusk','','Listen for owls. Sunset is 4:32 PM and the park closes at 5:02.'],
+['If time allows','+','115th Ave and SW 238th St','Pine Siskin, House Finch, Dark-eyed Junco, Canada Goose.','Optional, between stops 9 and 10. Wooded lots and small fields.'],
+['If time allows','','Fisher Creek ravine, owling','','After dusk at Ernst Pond, listen from Old Mill Rd south of SW 232nd, about 5:05 to 5:30 PM. Stay on the public road.']];
 $('day').innerHTML=day.map(d=>`<li><time>${d[0]}</time><span class="pin">${d[1]}</span><div><h3>${d[2]}</h3>${d[3]?`<p><strong>Look for:</strong> ${d[3]}</p>`:''}${d[4]?`<p class="tip">${d[4]}</p>`:''}</div><div class="t"></div></li>`).join('');
 
 $('day').querySelectorAll('li').forEach((li,i)=>{li.dataset.stop=day[i][1]});
