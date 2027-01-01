@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vashon South - West (Lisabeula) count guide</title>
+<meta name="robots" content="noindex,nofollow">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b2229);--ink:light-dark(#10292f,#e8f1f0);--soft:light-dark(#4a6268,#a5bcc0);--line:light-dark(#cbd8d8,#284650);--water:light-dark(#0f5566,#0a3a47);--land:light-dark(#e9ecd9,#33463f);--sec:light-dark(#c9dcb4,#48634f);--go:#e8590c;--gotext:light-dark(#b23f00,#ff9a5c);--bar:light-dark(#0f5566,#6fc3d3);--dim:light-dark(#9dbdc4,#3d6c78);--road:light-dark(#7f8c86,#93a79f);--creek:light-dark(#5fa3b5,#5d9fb0);--creekText:light-dark(#0f5566,#a9dcea)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Overpass,system-ui,sans-serif;overflow-x:clip}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 14px;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(25px,3.4vw,34px);line-height:1.1;margin:0 0 10px;font-weight:800}
+h3{font-size:20px;margin:0 0 4px;font-weight:800}p{margin:0 0 12px;max-width:68ch}
+a{color:inherit;text-underline-offset:3px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.top{background:var(--water);color:#fff;padding-bottom:0}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,56px);align-items:center}
+.top svg{display:block;width:100%;height:auto}
+.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:18px 0}.facts dt{font-weight:800}.facts dd{margin:0}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:4px 18px;background:#fff;color:#0f4150;font-weight:800;text-decoration:none;border-radius:6px;margin:0 8px 10px 0}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+.note{font-size:14px;opacity:.9}
+@media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band top"><div class="in hero"><div>
+<h1>Vashon South - West (Lisabeula)</h1>
+<p>Christmas Bird Count, Sunday, January 3, 2027. Fifteen places on one 14.8-mile route, with about 42 minutes of driving, plus one optional stop. Lisabuela Park, Christensen Pond and Ernst Pond get two visits each.</p>
+<dl class="facts">
+<dt>Light</dt><dd>First light 7:22 AM, sunrise 7:57, sunset 4:32 PM, dark by 5:07</dd>
+<dt>Tide</dt><dd>Low 8:09 AM (8.3 ft), high 12:52 PM (11.2 ft), low 8:16 PM (−0.5 ft), at Tacoma</dd>
+<dt>Weather</dt><dd>38–44°F, 70–80% chance of rain through the day but under 0.1 inch, light south wind, 3–6 mph (National Weather Service, December 31)</dd></dl>
+<a class="btn" href="https://www.google.com/maps/dir/47.4046,-122.5216/47.3964,-122.4993/47.3972,-122.5263/47.3905,-122.5250/47.3917,-122.5035/47.3767,-122.5059/47.3821,-122.4848/47.4127,-122.4922/47.4149,-122.5074/47.4046,-122.5216/data=!4m2!4m1!3e0">Driving directions</a><a class="btn" href="https://www.google.com/maps/d/u/0/viewer?mid=1sFxZVNhONMo2YlBMNKbkrNW_O2Y9wlc&ll=47.3962%2C-122.5100&z=14">Sector boundary map</a>
+</div><svg id="map" viewBox="180 0 760 900" role="img" aria-label="Map of the Lisabeula sector showing fifteen numbered stops, one optional stop, the driving loop and the surrounding roads"></svg></div></header>
+
+<style>
+.day{list-style:none;margin:22px 0 0;padding:0}
+.day li{display:grid;grid-template-columns:150px 40px minmax(0,1fr) auto;gap:6px 18px;align-items:start;padding:12px 0;border-top:1px solid var(--line)}
+.day time{font-weight:800;font-size:18px;font-variant-numeric:tabular-nums}
+.pin{width:34px;height:34px;border-radius:50%;background:var(--go);color:#fff;font-weight:800;display:grid;place-items:center;line-height:1;padding-top:3px}
+.day p{margin:0}.day .tip{color:var(--soft);font-size:15px}.day .t button{min-height:44px;padding:4px 14px;border:1.5px solid var(--line);border-radius:6px;background:none;color:var(--ink);font:600 15px Overpass,system-ui,sans-serif;cursor:pointer}.day button:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+.jump{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}.jump .in{display:flex;gap:26px}.jump a{display:flex;align-items:center;min-height:48px;font-weight:800;text-underline-offset:5px}section{scroll-margin-top:60px}
+@media(max-width:680px){.day li{grid-template-columns:40px minmax(0,1fr)}.day time{grid-column:1/-1}.day .t{grid-column:2}}
+</style>
+<nav class="jump" aria-label="Sections"><div class="in"><a href="#sched">Schedule</a><a href="#check">Checklist</a><a href="#rare">Rarities</a></div></nav>
+<main><section class="band" id="sched"><div class="in"><h2>Schedule</h2>
+<p>Numbers match the map. Roadside stops list their target birds here. For the other stops, use the button to see the birds in the checklist. Morning tides stay high, so scan open water early and save shorebirds for the late Lisabuela visit.</p>
+<ol class="day" id="day"></ol></div></section>
+
+<style>.alt{background:light-dark(#eef3ec,#102c34)}</style>
+<style>
+#check{--line:light-dark(#d5dfdf,#284650);--top:light-dark(#0f5566,#0a3a47);--go:light-dark(#d14e06,#ff8a47);--grp:light-dark(#e6efe0,#1d3c40);
+
+.key{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 14px;font-weight:600}.key span{display:flex;align-items:center;gap:8px}
+.picks{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.picks button{min-height:44px;padding:4px 14px;border:1.5px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:600 16px Overpass,system-ui,sans-serif;cursor:pointer}
+.picks button[aria-pressed=true]{background:var(--top);border-color:var(--top);color:#fff}
+button:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+th{font-weight:600;text-align:left}thead th{vertical-align:bottom;padding:0 0 6px}
+thead th.c{font-size:13px;line-height:1.15;text-align:center}thead b{display:block;font-weight:800;font-size:14px;color:var(--go)}
+col.n{width:30%}col.q{width:13%}
+tbody td,tbody th{border-bottom:1px solid var(--line);padding:6px 0;height:34px}
+tbody th{font-size:16px;line-height:1.2;padding-right:6px}td{text-align:center;line-height:0}
+td.q{border-left:1px solid var(--line)}
+tr.g th{background:var(--grp);font-weight:800;font-size:15px;padding:7px 8px}
+i{display:inline-block;border-radius:50%;flex:none}
+.l3{width:18px;height:18px;background:var(--go)}
+.l2{width:18px;height:18px;border:2px solid var(--go);background:linear-gradient(90deg,var(--go) 50%,transparent 50%)}
+.l1{width:10px;height:10px;border:2px solid var(--soft)}
+h3{font-size:24px;line-height:1.1;margin:30px 0 8px;font-weight:800}
+.long{columns:2;column-gap:32px;list-style:none;margin:0 0 16px;padding:0}.long li{break-inside:avoid;border-bottom:1px solid var(--line);padding:6px 0;line-height:1.25}.long span{color:var(--soft)}
+.hide{align-items:center;gap:6px 14px}.hide p{margin:0;color:var(--soft)}.hide[hidden]{display:none}
+.add{border:1.5px solid var(--line);border-radius:6px;margin:0 0 18px;padding:0 14px}.add summary{min-height:44px;padding:9px 0;font-weight:600;cursor:pointer}.add[open]{padding-bottom:14px}
+.add label{display:block;font-weight:600;margin:0 0 4px}textarea,select{width:100%;font:16px Overpass,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--soft);border-radius:6px;padding:9px;margin:0 0 12px}textarea{height:110px;resize:vertical}select{min-height:44px;max-width:360px;display:block}
+.add button,.saved button{min-height:44px;padding:4px 16px;border:1.5px solid var(--top);border-radius:6px;background:var(--top);color:#fff;font:600 16px Overpass,system-ui,sans-serif;cursor:pointer}.saved button{background:none;color:var(--ink);border-color:var(--line)}.add button:disabled{opacity:.5;cursor:default}
+[role=status]{margin:10px 0 0}[role=status]:empty{display:none}.saved{list-style:none;margin:10px 0 0;padding:0}.saved li{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding:6px 0;line-height:1.3}
+#sum{font-size:20px;font-weight:800;margin:0 0 6px}#sum:empty{display:none}td.q{font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums}
+.note{font-size:14px;color:var(--soft)}.w{display:none}
+@media(max-width:680px){thead th.c{height:104px;white-space:nowrap}thead th.c span{writing-mode:vertical-rl;transform:rotate(180deg);display:inline-block;font-size:14px}thead th.c b{font-size:13px;margin-top:4px}table:not(.has) .q{display:none}col.n{width:38%}table:not(.has) col.q{width:0}.has col.n{width:33%}.has col.q{width:13%}tbody th{font-size:15px}.l3,.l2{width:15px;height:15px}.l1{width:9px;height:9px}.long{columns:1}}
+
+.w{display:none}.note{opacity:1}#sheet{max-width:900px}}
+</style>
+<section class="band" id="check" style="padding-top:0"><div class="in"><h2>Bird checklist</h2>
+<p>Every species with a December or January record in the sector, A to Z, and how likely it is at each place. Paste your eBird checklists here to fill in counts.</p><div id="sheet">
+<div class="key"><span><i class="l3"></i>Likely</span><span><i class="l2"></i>Possible</span><span><i class="l1"></i>Long shot</span><span>Blank: no record found</span></div>
+<details class="add"><summary>Add counts from eBird</summary>
+<p>After you submit a stop in eBird Mobile, open that checklist on ebird.org. Select all, copy, and paste it here.</p>
+<label for="txt">Copied checklist</label><textarea id="txt" spellcheck="false"></textarea>
+<label for="stop">Stop</label><select id="stop"></select>
+<button type="button" id="save" disabled>Add counts</button><p role="status" id="say"></p><ul class="saved" id="saved"></ul></details>
+<p id="sum"></p>
+<div id="check-table" style="scroll-margin-top:64px"></div><div class="picks" id="picks" role="group" aria-label="Show birds for one place"></div>
+<div class="picks hide" id="bar"><button type="button" id="hide" aria-pressed="false">Hide found birds</button><p id="left" aria-live="polite"></p></div>
+<table><colgroup id="cols"></colgroup><thead id="head"></thead><tbody id="rows"></tbody></table>
+<section id="longs"><h3>Long shots everywhere</h3><p>These have a record in the sector in December or January, but don't expect them. Take photos or notes if you find one.</p><ul class="long" id="long"></ul></section>
+<p class="note">Counts: different stops are added together. If one stop has more than one checklist, such as two visits to Lisabuela, the higher count for each species is used so birds are not counted twice. X means present but not counted. A bird counted at any stop is treated as found for the whole sector.</p>
+
+</div></div></section>
+<style>
+.rare{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,56px);align-items:start;margin-top:18px}
+.rare svg{display:block;width:100%;height:auto;border-radius:6px}
+.rare ul{list-style:none;margin:0;padding:0}.rare li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:4px 12px;padding:12px 0;border-top:1px solid var(--line)}
+.rare li p{margin:2px 0 0}.rare .pin{background:#6a2c91}
+@media(max-width:680px){.rare{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="rare" style="padding-top:0"><div class="in"><h2>Where the rarities were found</h2>
+<p>eBird records from December and January, all years, for species that are unusual here in winter. Purple letters are rarity pins and small numbers are our stops. These are past sightings, so most of these birds won't be there now. Take photos or notes if you find one.</p>
+<div class="rare"><svg id="rmap" viewBox="180 0 760 900" role="img" aria-label="Map of the sector with six lettered pins where rarities were recorded"></svg><ul id="rlist"></ul></div>
+<p class="note" style="margin-top:14px">Pins sit at checklist locations, not the exact spot of each bird. Recent owl locations are left off this page.</p></div></section>
+<section class="band alt"><div class="in">
+<p class="note">Sources: <a href="https://ebird.org/barchart?r=L771579,L7947746,L5895436&bmo=12&emo=1&byr=1900&eyr=2026">eBird bar charts</a> and January and December checklists, viewed December 29, 2026; NOAA tide predictions for Tacoma; US Naval Observatory sun times. Map data: <a href="https://overturemaps.org">Overture Maps Foundation</a>, © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. At least 104 species are on record for December and January. Only part of the smaller stops' checklists were read, and eBird may hide locations of sensitive species.</p></div></section></main>
+
+<script src="guide-data.js"></script>
+<script>{
+const $=i=>document.getElementById(i);
+const G=a=>a.map(([x,y])=>[397+(x-783)*2.01,305+(y-320)*2]);
+const line=a=>a.map((p,i)=>(i?'L':'M')+p[0].toFixed(0)+' '+p[1].toFixed(0)).join('');
+const sector='47.4221 122.5251;47.4169 122.5277;47.4080 122.5339;47.4001 122.5382;47.3952 122.5394;47.3909 122.5383;47.3881 122.5360;47.3895 122.5252;47.3855 122.5147;47.3854 122.5058;47.3830 122.5058;47.3830 122.5104;47.3770 122.5129;47.3741 122.5151;47.3706 122.5144;47.3751 122.5033;47.3768 122.5033;47.3782 122.5024;47.3781 122.4982;47.3767 122.4982;47.3766 122.4858;47.3792 122.4852;47.3821 122.4830;47.3836 122.4807;47.3846 122.4820;47.3964 122.4819;47.3964 122.4890;47.4220 122.4884'.split(';').map(s=>{const[a,b]=s.split(' ');return[397+(122.5216-b)/8.58e-5,305+(47.4046-a)/5.83e-5]});
+const {land,route,mainRd,sideRd,creek,pond,rd}=window.guideData;
+const base=(id,w,o)=>`<clipPath id="${id}"><path d="${land}"/></clipPath><path d="${land}" fill="var(--land)"/><path d="${line(sector)}Z" fill="var(--sec)" clip-path="url(#${id})"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="${creek}" stroke="var(--creek)" stroke-width="2"/><path d="${pond}" fill="var(--creek)"/><path d="${sideRd}" stroke="var(--road)" stroke-width="2.5"/><path d="${mainRd}" stroke="var(--road)" stroke-width="5"/><path d="${line(sector)}Z" stroke="#10292f" stroke-width="6" stroke-dasharray="10 9"/><path d="${line(sector)}Z" stroke="#fff" stroke-width="2.5" stroke-dasharray="10 9"/><path d="${route}" stroke="var(--go)" stroke-width="${w}" opacity="${o}"/></g>`+rd.map(([s,x,y,r])=>`<text x="${x}" y="${y}" transform="rotate(${r||0} ${x} ${y})" text-anchor="middle" font-size="17" fill="var(--ink)" stroke="var(--sec)" stroke-width="4" paint-order="stroke">${s}</text>`).join('')+['Fisher Creek','ravine'].map((s,i)=>`<text x="798" y="${598+i*21}" text-anchor="middle" font-size="19" font-style="italic" fill="var(--creekText)" stroke="var(--sec)" stroke-width="5" paint-order="stroke">${s}</text>`).join('');
+const place=[[1,'Christensen Pond',608,527,-26,6,'end'],[2,'Lisabuela Park',397,305,28,26,'start'],['2b','',516,260,0,0,'middle'],[3,'Airstrip',657,446,14,46,'middle'],[4,'Reddings Beach',341,437,24,-20,'start'],[5,'147th & 240th',450,570,0,44,'middle'],[6,'Wax Orchard Rd',604,680,-26,6,'end'],[7,'SW strip',582,772,26,12,'start'],[8,'248th St',680,704,2,42,'middle'],[9,'Shawnee Rd',799,677,22,-30,'middle'],['9b','Harbor shore',852,697,-6,46,'middle'],[10,'Ernst Pond',729,383,26,6,'start'],[11,'Old Mill, north',734,205,26,6,'start'],[12,'Pasture',668,192,-26,8,'end'],[13,'Madrona Rd',562,126,-24,-14,'end'],['+','115th & 238th',858,526,-6,-28,'middle']];
+$('map').innerHTML=`${base('c',8,1)}<text x="205" y="640" fill="#fff" font-size="24" font-style="italic">Colvos</text><text x="205" y="668" fill="#fff" font-size="24" font-style="italic">Passage</text>`+place.map(([n,t,x,y,dx,dy,a])=>`<circle cx="${x}" cy="${y}" r="20" fill="#fff" stroke="var(--go)" stroke-width="6" ${n==='+'?'stroke-dasharray="7 5"':''}/><text x="${x}" y="${y+8}" text-anchor="middle" font-size="23" font-weight="800" fill="#10292f">${n}</text><text x="${x+dx}" y="${y+dy}" text-anchor="${a}" font-size="25" font-weight="800" fill="var(--ink)" stroke="var(--sec)" stroke-width="6" paint-order="stroke">${t.replace('&','&amp;')}</text>`).join('');
+
+const rare=[['A','Wax Orchards airstrip',657,446,0,0,['Acorn Woodpecker: December 30, 2022 to January 30, 2023','Rough-legged Hawk: December 7 and 29, 2012','Northern Saw-whet Owl: January 2, 2000']],['B','Lisabuela Park',397,305,0,0,['Black-bellied Plover: January 18, 2026','Harlequin Duck (4): January 18, 2026','Eurasian Wigeon (up to 3): January 2 and 3, 2023','Red-naped Sapsucker: January 1, 2004']],['C','Lisabeula Rd, above the park',424,283,62,0,['White-throated Sparrow: January 21, 2023']],['D','115th Ave near SW 238th St',859,549,0,0,['White-throated Sparrow: January 22, 2023']]];
+$('rmap').innerHTML=`<rect x="180" width="760" height="900" fill="var(--water)"/>${base('c2',5,.6)}`+place.filter(p=>p[0]!=='+').map(([n,t,x,y])=>`<circle cx="${x}" cy="${y}" r="13" fill="#fff" stroke="var(--go)" stroke-width="3"/><text x="${x}" y="${y+6}" text-anchor="middle" font-size="16" font-weight="800" fill="#10292f">${n}</text>`).join('')+rare.map(([n,t,x,y,dx,dy])=>{const X=x+dx,Y=y+dy-44;return`<path d="M${x} ${y}L${X-13} ${Y+15}A22 22 0 1 1 ${X+13} ${Y+15}Z" fill="#6a2c91" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><text x="${X}" y="${Y+9}" text-anchor="middle" font-size="25" font-weight="800" fill="#fff">${n}</text>`}).join('');
+$('rlist').innerHTML=rare.map(r=>`<li><span class="pin">${r[0]}</span><div><h3>${r[1]}</h3>${r[6].map(s=>`<p>${s}</p>`).join('')}</div></li>`).join('');
+
+const day=[['6:45–7:15 AM',1,'Christensen Pond, owling','','Listen for owls. Half-mile loop trail starts on Wax Orchard Rd just south of SW 236th. There is an 80% chance of rain overnight Saturday. If it is raining hard at 6:45 AM, skip the first stop and rely on dusk at Ernst Pond.'],
+['7:45–9:15 AM',2,'Lisabuela Park and Lisabeula Rd','','Tide is about 8 ft, so work the open water. Light is behind you. Also scan south into Christensen Cove and north toward the Green Valley Creek mouth.'],
+['9:17–9:21 AM','2b','SW 220th St, near 142nd Ave','American Robin, Varied Thrush, Common Raven, Rock Pigeon.','One quick roadside stop on the way to Wax Orchard Rd. Past count teams birded it in 2022 and 2023.'],
+['9:25–9:55 AM',3,'Wax Orchards airstrip','','Scan fields and fence lines.'],
+['10:05–10:35 AM',4,'Reddings Beach','','Tide is nearly 10 ft and rising. Scan from one spot.'],
+['10:37–10:55 AM',5,'147th Ave and SW 240th St','Varied Thrush, Golden-crowned Kinglet, Pine Siskin, Dark-eyed Junco, Song Sparrow, Brown Creeper.','Forested bluff loop on the way to Christensen Pond. Make two or three roadside stops. Past count teams birded it in 2021 and 2022.'],
+['11:00–11:45 AM',1,'Christensen Pond, daylight','','Walk the pond loop for forest birds. Parking is at the Wax Orchard Rd trailhead. No dogs.'],
+['11:50 AM–12:00',6,'Wax Orchard Rd near 248th','Red-breasted Sapsucker, Fox Sparrow, House Finch.',''],
+['12:03–12:13 PM',7,'Southwest strip, Bates Walk SW','Pacific Wren, Golden-crowned Kinglet, Red-breasted Nuthatch, Cedar Waxwing.','Dense forest with no past checklists found inside it. Stop before the shoreline houses, which belong to the Paradise Cove route.'],
+['12:17–12:30 PM',8,'248th St and Old Mill Rd','American Goldfinch, Varied Thrush, Red-tailed Hawk.','Lunch follows, 12:30–1:10 PM.'],
+['1:10–1:25 PM',9,'Shawnee Rd','House Sparrow, Purple Finch, Varied Thrush.','The only sector record found for House Sparrow. Listen toward the creek ravine just north.'],
+['1:27–1:38 PM','9b','Quartermaster Harbor shore, foot of Shawnee Rd','','Our boundary follows this shoreline and the harbor is not shaded as ours. Agree with the neighboring team who counts birds on the water. Find a safe pullout on Vashon Hwy.'],
+['1:45–2:35 PM',10,'Wax Orchard Park and Ernst Pond','','County park with about 4 miles of trails, forest, wetland and pasture. Walk the pond, the Fisher Creek trail and the meadow edge. Stay on trails to protect rein orchids. Shoulder parking on Old Mill Rd is narrow, so share a car.'],
+['2:38–2:50 PM',11,'Old Mill Rd north of 220th','','Check chickadee flocks for other small birds.'],
+['2:55–3:00 PM',12,'Westside Hwy pasture','Red-tailed Hawk, American Robin, Dark-eyed Junco and Song Sparrow along the field edges.','Quick scan just north of SW 220th. SW 204th does not connect through, so reach it from 220th.'],
+['3:05–3:25 PM',13,'Madrona Rd, Green Valley Creek','Varied Thrush, Golden-crowned Kinglet, Dark-eyed Junco, Pine Siskin. Listen for Pacific Wren and Brown Creeper from the ravine.','Large forested ravine with few past checklists. Twelve Varied Thrushes were counted here on December 29, 2024.'],
+['3:35–4:15 PM',2,'Lisabuela Park, second visit','','Tide falls from about 8 ft to 6 ft, the best shorebird window. Sun may be in your eyes.'],
+['4:25–5:05 PM',10,'Ernst Pond at dusk','','Listen for owls. Sunset is 4:32 PM.'],
+['If time allows','+','115th Ave and SW 238th St','Pine Siskin, House Finch, Dark-eyed Junco, Canada Goose.','Optional, between stops 9 and 10. Wooded lots and small fields.']];
+$('day').innerHTML=day.map(d=>`<li><time>${d[0]}</time><span class="pin">${d[1]}</span><div><h3>${d[2]}</h3>${d[3]?`<p><strong>Look for:</strong> ${d[3]}</p>`:''}${d[4]?`<p class="tip">${d[4]}</p>`:''}</div><div class="t"></div></li>`).join('');
+
+$('day').querySelectorAll('li').forEach((li,i)=>{li.dataset.stop=day[i][1]});
+}</script>
+<script>{
+const places=[['Lisabuela','2'],['Reddings Beach','4'],['Harbor shore','9b'],['Airstrip','3'],['Christensen','1'],['Ernst Pond','10'],['Old Mill north','11'],['Roadsides','rest']];
+const [groups,longs]=[[["Ducks and geese", [["Canada Goose", "20120102"], ["American Wigeon", "20000100"], ["Mallard", "20010101"], ["Surf Scoter", "31300000"], ["Bufflehead", "33301300"], ["Common Goldeneye", "31300000"], ["Barrow's Goldeneye", "21200000"], ["Hooded Merganser", "30101100"], ["Common Merganser", "30200000"], ["Red-breasted Merganser", "21000000"]]], ["Grebes, loons and cormorants", [["Horned Grebe", "31000000"], ["Red-necked Grebe", "31000000"], ["Western Grebe", "21000000"], ["Red-throated Loon", "20100000"], ["Pelagic Cormorant", "21000000"], ["Double-crested Cormorant", "32100000"]]], ["Shorebirds, gulls and seabirds", [["Killdeer", "30020000"], ["Spotted Sandpiper", "31000000"], ["Common Murre", "20000000"], ["Pigeon Guillemot", "21000000"], ["Rhinoceros Auklet", "21000000"], ["Short-billed Gull", "32100000"], ["Glaucous-winged Gull", "30300000"]]], ["Heron, raptors and owls", [["Great Blue Heron", "20010101"], ["Bald Eagle", "31020110"], ["Red-tailed Hawk", "10030222"], ["Barred Owl", "00002001"], ["American Kestrel", "10030100"], ["Merlin", "20010000"]]], ["Pigeons, hummingbird, kingfisher and woodpeckers", [["Rock Pigeon", "10020101"], ["Anna's Hummingbird", "20021010"], ["Belted Kingfisher", "32201001"], ["Red-breasted Sapsucker", "00000121"], ["Downy Woodpecker", "10003010"], ["Northern Flicker", "20032333"]]], ["Forest birds", [["Steller's Jay", "32032203"], ["American Crow", "31231103"], ["Common Raven", "12033233"], ["Black-capped Chickadee", "32022213"], ["Chestnut-backed Chickadee", "33023333"], ["Ruby-crowned Kinglet", "21013223"], ["Golden-crowned Kinglet", "23013333"], ["Red-breasted Nuthatch", "10023132"], ["Brown Creeper", "21003131"], ["Pacific Wren", "30013232"], ["Bewick's Wren", "23012121"], ["European Starling", "10030100"], ["Varied Thrush", "23003233"], ["Hermit Thrush", "11000130"], ["American Robin", "32033233"]]], ["Finches, sparrows and blackbird", [["House Finch", "00020102"], ["Red Crossbill", "00002200"], ["Pine Siskin", "23013113"], ["Fox Sparrow", "10001032"], ["Dark-eyed Junco", "33032233"], ["Golden-crowned Sparrow", "10010012"], ["Song Sparrow", "33013333"], ["Spotted Towhee", "13013233"], ["Red-winged Blackbird", "01000211"]]]], [["Cackling Goose", "10000000"], ["Trumpeter Swan", "00000100"], ["Eurasian Wigeon", "10000000"], ["Northern Pintail", "10000000"], ["Green-winged Teal", "00000100"], ["Ring-necked Duck", "10000100"], ["Greater Scaup", "10000000"], ["Lesser Scaup", "00000100"], ["Harlequin Duck", "10000000"], ["White-winged Scoter", "11100000"], ["Black Scoter", "10000000"], ["Pied-billed Grebe", "10000000"], ["Pacific Loon", "10000000"], ["Common Loon", "10000000"], ["Brandt's Cormorant", "10000000"], ["Black-bellied Plover", "10000000"], ["Marbled Murrelet", "11000000"], ["Bonaparte's Gull", "10000000"], ["Ring-billed Gull", "11000000"], ["Western Gull", "00100000"], ["California Gull", "10000000"], ["American Herring Gull", "00000001"], ["Sharp-shinned Hawk", "00010000"], ["Cooper's Hawk", "00010000"], ["Northern Harrier", "00010100"], ["Rough-legged Hawk", "00010000"], ["American Barn Owl", "00000001"], ["Great Horned Owl", "00000101"], ["Northern Saw-whet Owl", "00010001"], ["Peregrine Falcon", "00010000"], ["Band-tailed Pigeon", "00010000"], ["Mourning Dove", "00010100"], ["Acorn Woodpecker", "00010000"], ["Red-naped Sapsucker", "10000000"], ["Hairy Woodpecker", "00000011"], ["Pileated Woodpecker", "00011010"], ["Hutton's Vireo", "10000110"], ["Bushtit", "00000011"], ["Cedar Waxwing", "10000001"], ["Yellow-rumped Warbler", "00000010"], ["House Sparrow", "00000001"], ["Purple Finch", "00000001"], ["American Goldfinch", "10000001"], ["White-crowned Sparrow", "00000010"], ["White-throated Sparrow", "10000001"]]],az=(a,b)=>a[0].localeCompare(b[0],'en'),main=groups.flatMap(g=>g[1]).sort(az),all=main.concat(longs).sort(az);longs.sort(az);
+const $=i=>document.getElementById(i),word=['','Long shot','Possible','Likely'];
+const mark=v=>v>0?`<i class="l${v}" role="img" aria-label="${word[v]}"></i>`:'';
+const row=([s,m],cs)=>`<tr><th scope="row">${esc(s)}</th>${cs.map(c=>`<td>${mark(+m[c])}</td>`).join('')}<td class="q">${num(s,pick)}</td></tr>`;
+const stops=[['1','Christensen Pond',4],['2','Lisabuela Park',0],['2b','Lisabeula Rd',7],['3','Airstrip',3],['4','Reddings Beach',1],['5','147th Ave and 240th St',7],['6','Wax Orchard Rd',7],['7','SW strip',7],['8','248th St',7],['9','Shawnee Rd',7],['9b','Harbor shore',2],['10','Ernst Pond',5],['11','Old Mill, north',6],['12','Pasture',7],['13','Madrona Rd',7],['+','115th Ave and 238th St',7],['other','Somewhere else',7]];
+const esc=t=>String(t).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`),known=new Map(all.map(x=>[x[0].toLowerCase(),x[0]]));
+let lists=[],tally=[],hide=false;
+/* found = counted in any pasted eBird checklist */
+const isF=s=>!!(tally[-1]&&tally[-1].has(s)),vis=a=>hide?a.filter(x=>!isF(x[0])):a;
+/* tally[-1 or place] : species -> number, or 'X' when present but uncounted */
+function add(){tally=[];const per=new Map();
+for(const l of lists){const k=l.stop==='other'?'other'+l.id:l.stop;if(!per.has(k))per.set(k,{p:(stops.find(s=>s[0]===l.stop)||[0,0,7])[2],m:new Map()});const m=per.get(k).m;for(const {s,n} of l.birds||[])m.set(s,Math.max(m.get(s)||0,+n||0))}
+for(const {p,m} of per.values())for(const i of [-1,p]){const t=tally[i]||(tally[i]=new Map());m.forEach((n,s)=>t.set(s,(t.get(s)||0)+n))}}
+const num=(s,p)=>{const t=tally[p];return t&&t.has(s)?t.get(s)||'X':''};
+const base=n=>{n=n.trim().replace(/\u2019/g,"'").replace(/\s*\([^)]*\)\s*$/,'');return known.get(n.toLowerCase())||n};
+function read(t){const L=t.replace(/\r/g,'').split('\n').map(x=>x.trim()).filter(Boolean),b=new Map(),put=(s,n)=>{s=base(s);b.set(s,(b.get(s)||0)+(+n||0))};
+const sci=/^[A-Z][a-z]+( [a-z(\[]|\/| sp\.| x ).*/,at=L.map((x,i)=>/^Number observed:/i.test(x)?i:-1).filter(i=>i>=0);
+if(at.length)for(const i of at){const n=(L[i].split(':')[1].trim()||L[i+1]||'').replace(/,/g,'');let j=i-1;if(/^\d+$|^X$/i.test(L[j]))j--;
+/* the name sits one line above its scientific name */
+if(!known.has(base(L[j]).toLowerCase())&&j>0&&sci.test(L[j]))j--;if(L[j])put(L[j],n)}
+else for(let i=0;i<L.length;i++){const x=L[i].replace(/\u2019/g,"'");let m;
+if((m=x.match(/^"?([^",]+)"?,"?(\d+|X)"?(,|$)/i))&&!/^species$/i.test(m[1]))put(m[1],m[2]);
+else if((m=x.match(/^(\d+|X)\s+(.+)$/i))&&known.has(base(m[2]).toLowerCase()))put(m[2],m[1]);
+else if((m=x.match(/^(.+?)\s*[:\t (]\s*(\d+|X)\)?$/i))&&known.has(base(m[1]).toLowerCase()))put(m[1],m[2]);
+else if(known.has(base(x).toLowerCase())&&/^(\d+|X)$/i.test(L[i-1]||''))put(x,L[i-1])}
+const g=r=>(t.match(r)||[])[1]||'',d=t.match(/\b(\d{1,2} [A-Z][a-z]{2} \d{4})\s+(\d{1,2}:\d\d [AP]M)?/)||[];
+const loc=g(/\nLocation\s*\n\s*(.+)/),key=t.match(/\nLocation\s*\n/)?loc:'';
+return{id:g(/\b(S\d{6,})\b/),date:d[1]||'',time:d[2]||'',loc,stop:/lisabuela park/i.test(key)?'2':/christensen/i.test(key)?'1':/wax orchards.*airport/i.test(key)?'3':/reddings|cross landing/i.test(key)?'4':/ernst/i.test(key)?'10':'',birds:[...b].map(([s,n])=>({s,n}))}}
+const day=document.getElementById('day');
+day.querySelectorAll('li').forEach(li=>{const t=li.querySelector('.t'),p=(stops.find(s=>s[0]===li.dataset.stop)||[0,0,7])[2];const b=document.createElement('button');b.type='button';b.textContent=p===7?'Roadside birds':`Birds at ${places[p][0]}`;b.onclick=()=>{pick=p;draw();go('check-table')};t.append(b)});
+const go=id=>document.getElementById(id).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+document.querySelector('.jump').addEventListener('click',e=>{const a=e.target.closest('a');if(a){e.preventDefault();go(a.hash.slice(1))}});
+let pick=-1;
+/* long shots and new birds join the main table once counted */
+const full=()=>{const t=tally[-1];if(!t)return main;const have=new Set(main.map(x=>x[0]));return main.concat([...t.keys()].filter(s=>!have.has(s)).map(s=>all.find(x=>x[0]===s)||[s,'00000000'])).sort(az)};
+function draw(){
+const cs=pick<0?places.map((p,i)=>i):[pick];
+$('cols').innerHTML=`<col class="n"${pick<0?'':' style="width:60%"'}>${cs.map(()=>'<col>').join('')}<col class="q">`;
+$('head').innerHTML=`<tr><th scope="col">Species</th>${cs.map(c=>`<th scope="col" class="c"><span>${places[c][0]}</span><b>${places[c][1]}</b></th>`).join('')}<th scope="col" class="c q">Count</th></tr>`;
+const band=t=>`<tr class="g"><th colspan="${cs.length+2}" scope="colgroup">${t}</th></tr>`;
+if(pick<0)$('rows').innerHTML=vis(full()).map(x=>row(x,cs)).join('');
+else{const seen=new Set(all.filter(x=>+x[1][pick]).map(x=>x[0])),more=[...(tally[pick]||new Map()).keys()].filter(s=>!seen.has(s)).sort().map(s=>[s,'0']);$('rows').innerHTML=[3,2,1].map(v=>{const r=vis(all.filter(x=>+x[1][pick]===v));return r.length?band(`${word[v]} (${r.length})`)+r.map(x=>row(x,cs)).join(''):''}).join('')+(more.length&&!hide?band(`Counted here, no earlier record (${more.length})`)+more.map(x=>row(x,cs)).join(''):'')}
+const L=longs.filter(x=>!isF(x[0]));$('longs').hidden=pick>=0||!L.length;
+$('long').innerHTML=L.map(([s,m])=>`<li><strong>${s}</strong> <span>${[...m].map((v,i)=>+v?places[i][0]:'').filter(Boolean).join(', ')}</span></li>`).join('');
+const pool=pick<0?all:all.filter(x=>+x[1][pick]),n=pool.filter(x=>isF(x[0])).length;
+$('hide').setAttribute('aria-pressed',hide);$('left').textContent=!lists.length?'None found yet. Add counts from eBird above.':n===pool.length?'Every listed bird here has been found.':`${pool.length-n} still to find`;
+[...$('picks').children].forEach((b,i)=>b.setAttribute('aria-pressed',i-1===pick));
+}
+$('picks').innerHTML=['All places',...places.map(p=>p[0])].map((t,i)=>`<button type="button" id="p${i}">${t}</button>`).join('');
+$('picks').addEventListener('click',e=>{const b=e.target.closest('button');if(b){pick=+b.id.slice(1)-1;draw()}});
+draw();
+$('stop').innerHTML='<option value="">Choose the stop</option>'+stops.map(([k,n])=>`<option value="${k}">${k==='other'?n:k+'. '+n}</option>`).join('');
+$('hide').addEventListener('click',()=>{hide=!hide;draw()});
+let db=null,got=null,wait=!!(window.claude&&claude.use);
+const say=t=>{$('say').textContent=t},plural=(n,w)=>`${n} ${w}${n===1?'':w==='species'?'':'s'}`,real=s=>!/ sp\.| x |\//.test(s);
+const ready=()=>{$('save').disabled=!(!wait&&got&&got.birds.length&&$('stop').value)};
+function show(){add();document.querySelector('table').classList.toggle('has',lists.length>0);
+const t=tally[-1];$('sum').textContent=t?`${plural([...t.keys()].filter(real).length,'species')}, ${plural([...t.values()].reduce((a,b)=>a+b,0),'bird')} so far`:'';
+$('saved').innerHTML=[...lists].sort((a,b)=>(a.at||0)-(b.at||0)).map(l=>{const s=stops.find(s=>s[0]===l.stop)||['','Stop'],n=s[0]==='other'&&l.loc?l.loc:s[1];return`<li><span><strong>${esc(n)}</strong><br>${esc([[l.date,l.time].filter(Boolean).join(', '),plural((l.birds||[]).length,'species')].filter(Boolean).join(' · '))}</span><button type="button" data-id="${esc(l.id)}" aria-label="Remove ${esc(n)} ${esc(l.time||'')}">Remove</button></li>`}).join('');draw()}
+$('txt').addEventListener('input',()=>{const t=$('txt').value;got=t.trim()?read(t):null;if(!got)say('');
+else if(!got.birds.length)say('No species and counts found. Copy the whole checklist page on ebird.org, then paste again.');
+else{if(got.stop)$('stop').value=got.stop;const odd=got.birds.filter(b=>!known.has(b.s.toLowerCase())).map(b=>b.s);
+say((got.id&&lists.some(l=>l.id===got.id)?'This checklist was already added, so this will replace it. ':'')+`Found ${plural(got.birds.length,'species')}${got.date?` from ${got.date}${got.time?', '+got.time:''}`:''}.`+(got.date&&got.date!=='3 Jan 2027'?' This is not from count day, January 3.':'')+(odd.length?` Not on our list, ${odd.length===1?'it':'they'} will be added: ${odd.join(', ')}`:''))}
+ready()});
+$('stop').addEventListener('change',ready);
+$('save').addEventListener('click',async()=>{const id=got.id||'P'+Date.now(),d={stop:$('stop').value,date:got.date,time:got.time,loc:got.loc,birds:got.birds,at:Date.now()};$('save').disabled=true;
+try{if(db)await db.doc('checklists/'+id).set(d);else{lists=lists.filter(l=>l.id!==id).concat({...d,id});show()}
+$('txt').value='';$('stop').value='';got=null;say(db?'Counts added and saved.':'Counts added, but not saved here. They will go when you close this page.')}
+catch(e){say('The counts could not be saved. Your pasted text is still here, so try again.');ready()}});
+$('saved').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const id=b.dataset.id;b.disabled=true;
+try{if(db)await db.doc('checklists/'+id).delete();else{lists=lists.filter(l=>l.id!==id);show()}}catch(x){b.disabled=false;document.querySelector('.add').open=true;say('That checklist could not be removed. Try again.')}});
+(async()=>{if(!wait)return;const late='Saved counts cannot be reached yet, so the totals may be out of date.';
+const open=t=>{document.querySelector('.add').open=true;say(t)},timer=setTimeout(()=>open(late),10000);
+const d=await claude.use('db').catch(()=>null);wait=false;ready();if(!d){clearTimeout(timer);return}db=d;
+d.collection('checklists').onSnapshot(s=>{lists=s.docs.map(x=>({...x.data(),id:x.id}));show();
+if(!s.metadata||!s.metadata.fromCache){clearTimeout(timer);if($('say').textContent===late)say('')}},()=>{clearTimeout(timer);open('Saved counts could not be loaded. Reload the page to try again.')})})();
+}</script></body></html>
