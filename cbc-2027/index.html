@@ -39,6 +39,7 @@ a{color:inherit;text-underline-offset:3px}
 <style>
 .day{list-style:none;margin:22px 0 0;padding:0}
 .day li{display:grid;grid-template-columns:150px 40px minmax(0,1fr) auto;gap:6px 18px;align-items:start;padding:12px 0;border-top:1px solid var(--line)}
+.only{color:light-dark(#b34205,#ff8a47)}
 .day .pin:empty{visibility:hidden}
 .day time{font-weight:800;font-size:18px;font-variant-numeric:tabular-nums}
 .pin{width:34px;height:34px;border-radius:50%;background:var(--go);color:#fff;font-weight:800;display:grid;place-items:center;line-height:1;padding-top:3px}
@@ -48,7 +49,7 @@ a{color:inherit;text-underline-offset:3px}
 </style>
 <nav class="jump" aria-label="Sections"><div class="in"><a href="#sched">Schedule</a><a href="#check">Checklist</a><a href="#rare">Rarities</a></div></nav>
 <main><section class="band" id="sched"><div class="in"><h2>Schedule</h2>
-<p>Numbers match the map. Roadside stops list their target birds here. For the other stops, use the button to see the birds in the checklist. Morning tides stay high, so scan open water early and save shorebirds for the late Lisabuela visit.</p>
+<p>Numbers match the map. Roadside stops list their target birds here. For the other stops, use the button to see the birds in the checklist. “Likely only here” flags birds the checklist marks Likely at that stop and nowhere else. Morning tides stay high, so scan open water early and save shorebirds for the late Lisabuela visit.</p>
 <ol class="day" id="day"></ol></div></section>
 
 <style>.alt{background:light-dark(#eef3ec,#102c34)}</style>
@@ -186,6 +187,11 @@ const loc=g(/\nLocation\s*\n\s*(.+)/),key=t.match(/\nLocation\s*\n/)?loc:'';
 return{id:g(/\b(S\d{6,})\b/),date:d[1]||'',time:d[2]||'',loc,stop:/lisabuela park/i.test(key)?'2':/christensen/i.test(key)?'1':/wax orchards.*airport/i.test(key)?'3':/reddings|cross landing/i.test(key)?'4':/ernst/i.test(key)?'10':'',birds:[...b].map(([s,n])=>({s,n}))}}
 const day=document.getElementById('day');
 day.querySelectorAll('li').forEach(li=>{const t=li.querySelector('.t'),p=(stops.find(s=>s[0]===li.dataset.stop)||[0,0,7])[2];const b=document.createElement('button');b.type='button';b.textContent=p===7?'Roadside birds':`Birds at ${places[p][0]}`;b.onclick=()=>{pick=p;draw();go('check-table')};t.append(b)});
+/* birds marked Likely at one place only, flagged on that place's first daytime row */
+const flagged=new Set();
+day.querySelectorAll('li').forEach(li=>{const h=li.querySelector('h3'),p=places.findIndex(x=>x[1]===li.dataset.stop);if(p<0||flagged.has(p)||/owling|dusk/.test(h.textContent))return;flagged.add(p);
+const only=groups.flatMap(g=>g[1]).filter(([,m])=>m[p]==='3'&&m.split('3').length===2).map(x=>x[0]).sort();if(!only.length)return;
+const e=document.createElement('p');e.innerHTML='<strong class="only">Likely only here:</strong> ';e.append(only.join(', ')+'.');h.after(e)});
 const go=id=>document.getElementById(id).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 document.querySelector('.jump').addEventListener('click',e=>{const a=e.target.closest('a');if(a){e.preventDefault();go(a.hash.slice(1))}});
 let pick=-1;
