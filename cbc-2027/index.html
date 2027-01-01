@@ -28,7 +28,7 @@ a{color:inherit;text-underline-offset:3px}
 </style>
 <header class="band top"><div class="in hero"><div>
 <h1>Vashon South - West (Lisabeula)</h1>
-<p>Christmas Bird Count, Sunday, January 3, 2027. Fifteen places on an 18.9-mile route, with about 53 minutes of driving, plus one optional stop. We start at Christensen Pond at 6:45 AM and finish at Ernst Pond at dusk. Lisabuela Park, Christensen Pond and Ernst Pond get two visits each.</p>
+<p>Christmas Bird Count, Sunday, January 3, 2027. Fifteen places on an 18.9-mile route, with about 53 minutes of driving, plus one optional stop. We start at Christensen Pond at 7:00 AM and finish at Ernst Pond at dusk. Lisabuela Park, Christensen Pond and Ernst Pond get two visits each.</p>
 <dl class="facts">
 <dt>Light</dt><dd>First light 7:22 AM, sunrise 7:57, sunset 4:32 PM, dark by 5:07</dd>
 <dt>Tide</dt><dd>Low 8:09 AM (8.3 ft), high 12:52 PM (11.2 ft), low 8:16 PM (−0.5 ft), at Tacoma</dd>
@@ -130,7 +130,7 @@ const rare=[['A','Wax Orchards airstrip',657,446,0,0,['Acorn Woodpecker: Decembe
 $('rmap').innerHTML=`<rect x="180" width="760" height="900" fill="var(--water)"/>${base('c2',5,.6)}`+place.filter(p=>p[0]!=='+').map(([n,t,x,y])=>`<circle cx="${x}" cy="${y}" r="13" fill="#fff" stroke="var(--go)" stroke-width="3"/><text x="${x}" y="${y+6}" text-anchor="middle" font-size="16" font-weight="800" fill="#10292f">${n}</text>`).join('')+rare.map(([n,t,x,y,dx,dy])=>{const X=x+dx,Y=y+dy-44;return`<path d="M${x} ${y}L${X-13} ${Y+15}A22 22 0 1 1 ${X+13} ${Y+15}Z" fill="#6a2c91" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><text x="${X}" y="${Y+9}" text-anchor="middle" font-size="25" font-weight="800" fill="#fff">${n}</text>`}).join('');
 $('rlist').innerHTML=rare.map(r=>`<li><span class="pin">${r[0]}</span><div><h3>${r[1]}</h3>${r[6].map(s=>`<p>${s}</p>`).join('')}</div></li>`).join('');
 
-const day=[['6:45–7:15 AM',1,'Christensen Pond, owling','','Listen for owls. Half-mile loop trail starts on Wax Orchard Rd just south of SW 236th. There is an 80% chance of rain overnight Saturday. If it is raining hard at 6:45 AM, skip the first stop and rely on dusk at Ernst Pond.'],
+const day=[['7:00–7:30 AM',1,'Christensen Pond, owling','','Listen for owls. Half-mile loop trail starts on Wax Orchard Rd just south of SW 236th. There is an 80% chance of rain overnight Saturday. If it is raining hard at 7:00 AM, skip the first stop and rely on dusk at Ernst Pond.'],
 ['7:45–9:15 AM',2,'Lisabuela Park and Lisabeula Rd','','Tide is about 8 ft, so work the open water. Light is behind you. Also scan south into Christensen Cove and north toward the Green Valley Creek mouth.'],
 ['9:17–9:21 AM','2b','SW 220th St, near 142nd Ave','American Robin, Varied Thrush, Common Raven, Rock Pigeon.','One quick roadside stop on the way to Wax Orchard Rd. Past count teams birded it in 2022 and 2023.'],
 ['9:25–9:55 AM',3,'Wax Orchards airstrip','','Scan fields and fence lines.'],
